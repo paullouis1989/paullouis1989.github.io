@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# LinkedIn, Slack, iMessage and X all read the OpenGraph tags in index.html and proof.html.
+# There is no private path on this site: two static pages, two preview images.

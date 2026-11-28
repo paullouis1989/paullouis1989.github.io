@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The one-page proof - Paul Louis</title>
+<meta name="description" content="One page: what Paul Louis built, what it does, the numbers behind it, and the three decisions that shaped it. Plain English, no jargon.">
+<link rel="canonical" href="https://paullouis1989.github.io/proof">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paul Louis">
+<meta property="og:title" content="The one-page proof - Paul Louis">
+<meta property="og:description" content="What I built, what it does, and the numbers behind it. One page, plain English.">
+<meta property="og:url" content="https://paullouis1989.github.io/proof">
+<meta property="og:image" content="https://paullouis1989.github.io/proof-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The one-page proof: what the system does, in plain numbers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The one-page proof - Paul Louis">
+<meta name="twitter:description" content="What I built, what it does, and the numbers behind it.">
+<meta name="twitter:image" content="https://paullouis1989.github.io/proof-preview.png">
+<style>
+  :root {
+    --ink: #191d24;
+    --paper: #fcfaf6;
+    --card: #ffffff;
+    --muted: #5f6672;
+    --line: #e6ded1;
+    --navy: #1e3a55;
+    --brass: #9a6b3f;
+    --sage: #47604f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(900px 400px at 88% -10%, #f3ece0 0%, rgba(243,236,224,0) 60%), var(--paper);
+    color: var(--ink);
+    font: 17px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 58px 22px 76px; }
+  h1, h2, h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif; font-weight: 600; }
+  h1 { font-size: 34px; line-height: 1.12; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .mine { color: var(--brass); margin: 0 0 24px; font-size: 13px; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700; }
+  .lede { font-family: "Iowan Old Style", Georgia, serif; font-size: 20px; line-height: 1.5; margin: 0 0 26px; }
+  .links { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); padding: 15px 0; margin: 0 0 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px 20px; align-items: start; }
+  .links a { color: var(--navy); text-decoration: none; font-weight: 650; }
+  .links .btn { background: var(--navy); color: #fff; padding: 9px 13px; border-radius: 4px; text-align: center; }
+  .links .btn span { color: #cfdae4; }
+  .links a:hover { text-decoration: underline; }
+  .links span { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
+  h2 { font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); margin: 34px 0 11px; }
+  p { margin: 0 0 11px; }
+  ul { margin: 0 0 11px; padding-left: 20px; }
+  li { margin: 0 0 8px; }
+  .numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0 6px; }
+  .num { border-top: 2px solid var(--navy); padding-top: 9px; }
+  .num b { display: block; font-family: Georgia, serif; font-size: 25px; line-height: 1.1; letter-spacing: -0.01em; }
+  .num span { font-size: 12px; color: var(--muted); }
+  .cards { display: grid; gap: 12px; margin: 14px 0 0; }
+  .card { border: 1px solid var(--line); border-left: 4px solid var(--brass); border-radius: 6px; background: var(--card); padding: 15px 17px; box-shadow: 0 1px 2px rgba(25,29,36,0.04); }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0 0 6px; font-size: 15px; }
+  .card .n { color: var(--muted); font-size: 14px; }
+  .card .n b { color: var(--ink); font-size: 16px; }
+  .cta { display: inline-block; margin: 20px 0 0; background: var(--navy); color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 4px; font-weight: 650; }
+  .cta:hover { background: #162c42; }
+  .portrait { position: relative; margin: 4px 0 26px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #ece5d9; }
+  .portrait .pic { display: block; width: 100%; height: 400px; background: url("paul-louis.jpg") center 20% / cover no-repeat; }
+  .portrait figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 26px 16px 12px; color: #fff; font-size: 13px; letter-spacing: 0.02em; background: linear-gradient(to top, rgba(25,29,36,0.80), rgba(25,29,36,0)); }
+  .volunteered { border-left: 3px solid var(--sage); padding: 2px 0 2px 14px; margin: 24px 0 0; font-size: 15.5px; }
+  .more { margin-top: 40px; }
+  .more h2 { margin-top: 0; }
+  .personal { margin-top: 40px; border-top: 3px solid var(--brass); padding-top: 16px; }
+  .personal p { color: var(--muted); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 560px) {
+    .numbers { grid-template-columns: repeat(2, 1fr); }
+    .links, .groups { grid-template-columns: 1fr; }
+    h1 { font-size: 27px; }
+  }
+  @media print {
+    body { background: #fff; font-size: 11pt; }
+    main { padding: 0; max-width: none; }
+    .card, .group, .num { break-inside: avoid; }
+  }
+  .groups { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; margin: 16px 0 0; }
+  .group { border: 1px solid #e6ded1; border-radius: 7px; background: #ffffff; padding: 15px 16px; }
+  .group h3 { margin: 0 0 10px; font-family: inherit; font-size: 15px; font-weight: 600; letter-spacing: 0.02em; line-height: 1.3; }
+  .group .gsub { margin: 0 0 10px; color: #5f6672; font-size: 14px; line-height: 1.5; }
+  .group .item { margin: 0 0 12px; }
+  .group .item:last-child { margin-bottom: 0; }
+  .group .item a { color: var(--navy); font-size: 15px; font-weight: 650; line-height: 1.4; text-decoration: none; }
+  .group .item a:hover { text-decoration: underline; }
+  .group .item span { display: block; color: #5f6672; font-size: 14px; line-height: 1.5; }
+  @media (max-width: 560px) { .groups { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>The one-page proof</h1>
+  <p class="mine">Paul Louis &middot; systems, sales and marketing &middot; 27 November 2026</p>
+
+  <p class="lede">I build working systems for small businesses, and I have the sales record to know which ones are worth building. This page is the short version.</p>
+
+  <figure class="portrait">
+    <div class="pic" role="img" aria-label="Paul Louis, portrait"></div>
+    <figcaption>Paul Louis, West Palm Beach, Florida</figcaption>
+  </figure>
+
+  <div class="links">
+    <a href="/">The full portfolio<span>the longer version, with the case cards and the reasoning</span></a>
+    <a href="https://www.linkedin.com/in/scubawithpaul/">LinkedIn<span>profile and history</span></a>
+    <a class="btn" href="https://www.linkedin.com/in/scubawithpaul/">Message me on LinkedIn<span>the fastest way to reach me</span></a>
+  </div>
+
+  <p>One system runs my job search end to end on my own machine: it reads the mail, checks whether a posting is
+  still open, builds the tailored pack, and writes the follow-up on the day it is due. It has been in daily use for
+  weeks, not in a demo for an afternoon.</p>
+
+  <div class="numbers">
+    <div class="num"><b data-metric="tools">622</b><span>tools built</span></div>
+    <div class="num"><b data-metric="scheduledJobs">107</b><span>jobs on a schedule</span></div>
+    <div class="num"><b data-metric="automatedChecks">2721</b><span>automated checks</span></div>
+    <div class="num"><b data-metric="applicationsTracked">239</b><span>applications tracked</span></div>
+  </div>
+
+  <h2>Why that fits AI support work</h2>
+  <p>The job is keeping an agent useful when a customer's question does not match the happy path. That is exactly the
+  work below: read the real input, find where the answer lives, refuse rather than guess, and leave a record. Every
+  skill and tool an agent here builds has to add value it can point at, and it is used by me daily to run my
+  businesses and to start a new one. Nothing on this page is a collection of prompts: it is a working system that I
+  operate, and each part of it exists because a job needed it.</p>
+
+  <h2>What it does, plainly</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>It is the CRM, not a connector to one</h3>
+      <p>Pipeline stages, next actions, chases, forecasts and a daily board, running on a machine I own. It replaced
+      the two seats I was paying for, Salesforce and HubSpot, and I wrote the comparison against both rather than
+      assume it was better: what each one does that this does not, what this does that neither offers, and where a
+      real CRM would still win.</p>
+      <p class="n"><b data-metric="applicationsTracked">239</b> applications and their whole history tracked in it.</p>
+    </div>
+    <div class="card">
+      <h3>It is one agent, used all day</h3>
+      <p>The same agent runs my job search, my dog-walking business and the consulting work for the client named on
+      this page. A skill is added only when a real job needed it, so every tool exists because something failed
+      first, and each one is used the next morning rather than demonstrated once.</p>
+      <p class="n"><b data-metric="packsBuilt">475</b> application packs built through it, with a gate that refuses a duplicate send.</p>
+    </div>
+    <div class="card">
+      <h3>It refuses rather than guesses</h3>
+      <p>Two answers to one question is treated as a question, not a choice. An approval is tied to the exact words
+      approved, expires, and is spent once. A posting that has closed is refused before anything is read from it.</p>
+      <p class="n">One gate, so a mistake lands in a refusal instead of a stranger's inbox.</p>
+    </div>
+    <div class="card">
+      <h3>It says when it is broken</h3>
+      <p>Every stage prints what it did and what it could not do, in counts. A job that did not run is reported
+      broken, and a check that can only answer "fine" is treated as a check that is not working.</p>
+      <p class="n"><b data-metric="automatedChecks">2721</b> automated checks, and a daily audit that exits non-zero on a gap.</p>
+    </div>
+  </div>
+
+  <h2>And the sales record behind it</h2>
+  <ul>
+    <li><b>Your Ticket Travel</b>, the client I still serve: <b>75+</b> corporate and leisure accounts, account revenue up <b>41</b> percent, and <b>25</b> percent of new annual business from a referral programme I launched.</li>
+    <li>The same client's site, <a href="https://ytti.com/">ytti.com</a>, redesigned in <b>2022</b> and still maintained as a consultant.</li>
+    <li>Two-year quota at <b>Meta Power Solutions</b> finished <b data-metric="quotaOverPct">18</b> percent over, on a defined commercial territory.</li>
+    <li>An existing commercial book at <b>Vienna Coffee</b> grown <b data-metric="territoryGrowthPct">220</b> percent, to more than three times the book I inherited, on <b data-metric="accountVisitsPerWeek">40</b> in-person account visits a week, and including the brand partnership with 305 Cafecito around 305 Day, the festival celebrating Hispanic culture in Miami, which became the inspiration behind the products we put into accounts, alongside a partnership with a co-working space that then became a client of the coffee service too.</li>
+    <li>Two businesses of my own: a dog-walking service with <b data-metric="dogWalkingClients">50</b> recurring clients, and <b data-metric="scubaYears">9</b> years teaching diving before either.</li>
+  </ul>
+
+  <section class="more">
+    <h2>Social and shop work</h2>
+    <p>Running a small business's accounts is a craft, not a chore. Eleven addresses where I did it myself: filmed,
+    written, edited, priced and published, on businesses that had to pay for themselves. Self-taught, and the
+    demonstration is the accounts rather than a certificate.</p>
+
+    <div class="groups">
+      <div class="group">
+        <h3>West Palm Dog Walker</h3>
+        <div class="item">
+          <a href="https://www.tiktok.com/@westpalmdogwalker">TikTok</a>
+          <span>Filmed on the route: short clips that show the service instead of describing it.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.instagram.com/dogwalkerservicemiami/">Instagram</a>
+          <span>The same walking business, which began in Miami before West Palm.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.facebook.com/miamidogwalkingservice/">Facebook</a>
+          <span>Kept as the record of how it was built; two contracted walkers run those routes.</span>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>Miami Coffee Services</h3>
+        <p class="gsub">A sub-brand and concept designed and built for my role as Miami-Dade territory sales manager at Vienna Coffee.</p>
+        <div class="item">
+          <a href="https://www.instagram.com/coffeeservicemiami/">Instagram</a>
+          <span>The commercial coffee business: the offer, the photographs and the captions.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.facebook.com/miamicoffeeservices">Facebook</a>
+          <span>The same business in the same voice, on a second platform.</span>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>Calm Waters, and the shop around it</h3>
+        <div class="item">
+          <a href="https://www.amazon.com/dp/B0HP7JHBKQ">The coloring book</a>
+          <span>Written and laid out page by page, published as a paperback on Amazon KDP.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.amazon.com/author/paul-louis">The author page</a>
+          <span>The page behind the book, claimed and kept by me.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.ebay.com/usr/learnscubawithpaul">The eBay resale store</a>
+          <span>Still open and still selling the t-shirts, hats and dive gear.</span>
+        </div>
+      </div>
+
+      <div class="group">
+        <h3>Scuba with Paul</h3>
+        <div class="item">
+          <a href="https://www.youtube.com/@scubawithpaul">YouTube</a>
+          <span><b data-metric="youtubeVideos">58</b> videos filmed, edited and published solo, <b data-metric="youtubeViews">12977</b> views.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.instagram.com/scubawithpaul/">Instagram</a>
+          <span>The same footage cut for the feed, posted on a schedule I kept myself.</span>
+        </div>
+        <div class="item">
+          <a href="https://www.tripadvisor.com/Attraction_Review-g34227-d7001243-Reviews-Learn_Scuba_With_Paul-Fort_Lauderdale_Broward_County_Florida.html">Tripadvisor</a>
+          <span>Divers who found the school through the listing, with their reviews in their own words.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <h2>What it is, and what it is not</h2>
+  <p>No model training, no fine-tuning, no production machine learning: the AI work is orchestration, and that is a
+  choice rather than a limit. It is what a small business actually needs, which is to read the real input, call the
+  right tool, refuse rather than guess, and leave a record behind. The fluency is self-taught and applied daily on
+  my own businesses, which is why the demonstration is the accounts and the numbers on this page, and why the
+  comparison against the tools I replaced is written down rather than claimed.</p>
+
+  <section class="personal">
+    <h2>And last, the personal one</h2>
+    <p><b>Our Love Journey</b> is a book I wrote and built as a site: printed slips whose QR codes each open one chapter, pages that work on a phone, nothing behind a login. It is the most personal thing I have made, and it sits last on this page and on the portfolio, on purpose. <a href="https://our-love-journey.github.io/">our-love-journey.github.io</a></p>
+  </section>
+
+  <footer>Paul Louis &middot; Paul.Louis1989@gmail.com &middot; 954-728-0837 &middot; screenshots on request</footer>
+</main>
+</body>
+</html>

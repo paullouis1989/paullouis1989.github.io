@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paul Louis - I build the system, then show you the numbers</title>
+<meta name="description" content="Paul Louis builds working systems for small businesses: a job pipeline that runs itself, live client sites, and automation that reports its own failures. Ten years selling before any of it.">
+<link rel="canonical" href="https://paullouis1989.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paul Louis">
+<meta property="og:title" content="Paul Louis - I build the system, then show you the numbers">
+<meta property="og:description" content="Working systems for small businesses, and the sales record behind them. Every number on this page is counted from the files that produced it.">
+<meta property="og:url" content="https://paullouis1989.github.io/">
+<meta property="og:image" content="https://paullouis1989.github.io/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paul Louis, who builds the system and then shows the numbers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paul Louis - I build the system, then show you the numbers">
+<meta name="twitter:description" content="Working systems for small businesses, and the sales record behind them.">
+<meta name="twitter:image" content="https://paullouis1989.github.io/preview.png">
+<style>
+  :root {
+    --ink: #191d24;
+    --soft: #5f6672;
+    --line: #e6ded1;
+    --paper: #fcfaf6;
+    --card: #ffffff;
+    --navy: #1e3a55;
+    --brass: #9a6b3f;
+    --sage: #47604f;
+    --clay: #b07a5a;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 520px at 82% -8%, #f3ece0 0%, rgba(243,236,224,0) 62%),
+      var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main { max-width: 54rem; margin: 0 auto; padding: 3.75rem 1.4rem 5rem; }
+  h1, h2, h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif; font-weight: 600; }
+  h1 { font-size: clamp(2rem, 5.2vw, 2.9rem); line-height: 1.08; letter-spacing: -0.015em; margin: 0 0 1rem; text-wrap: balance; }
+  h2 { font-size: clamp(1.35rem, 3vw, 1.6rem); margin: 3.4rem 0 0.3rem; letter-spacing: -0.005em; }
+  h3 { font-size: 1.1rem; margin: 0 0 0.4rem; line-height: 1.3; }
+  p { margin: 0 0 1rem; }
+  .kicker { color: var(--brass); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 1.2rem; }
+  .lede { font-family: "Iowan Old Style", Georgia, serif; font-size: 1.3rem; line-height: 1.45; margin: 0 0 1rem; }
+  .soft { color: var(--soft); }
+  .sub { margin: 0 0 1.5rem; color: var(--soft); font-size: 0.96rem; }
+  a { color: var(--navy); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  strong, b { font-weight: 650; }
+  .rule { height: 1px; background: linear-gradient(90deg, var(--brass), rgba(154,107,63,0.06)); border: 0; margin: 3.4rem 0 0; }
+
+  .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2.1rem 0 0; }
+  .door { border: 1px solid var(--line); border-radius: 0.75rem; padding: 1.25rem 1.3rem; background: var(--card); box-shadow: 0 1px 2px rgba(25,29,36,0.04); }
+  .door.one { border-top: 3px solid var(--navy); }
+  .door.two { border-top: 3px solid var(--brass); }
+  .door p { margin: 0 0 0.75rem; font-size: 0.94rem; color: var(--soft); }
+  .door a { font-weight: 650; text-decoration: none; border-bottom: 2px solid rgba(30,58,85,0.35); padding-bottom: 1px; }
+  .door a:hover { border-bottom-color: var(--navy); }
+
+  .live { margin: 2.8rem 0 0; }
+  .live ol { list-style: none; counter-reset: live; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; }
+  .live li { counter-increment: live; border: 1px solid var(--line); border-radius: 0.75rem; background: var(--card); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 2px rgba(25,29,36,0.04); }
+  .thumb { position: relative; height: 5.2rem; display: flex; align-items: flex-end; padding: 0.55rem 0.7rem; }
+  .thumb b { font-family: "Iowan Old Style", Georgia, serif; color: #fff; font-size: 1.02rem; font-weight: 600; letter-spacing: 0.01em; text-shadow: 0 1px 6px rgba(0,0,0,0.35); }
+  .thumb i { position: absolute; top: 0.5rem; left: 0.7rem; font-style: normal; font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.82); }
+  .t-aeai { background: linear-gradient(135deg, #1e3a55 0%, #2f5b7a 55%, #47604f 100%); }
+  .t-port { background: linear-gradient(135deg, #9a6b3f 0%, #b07a5a 60%, #1e3a55 100%); }
+  .t-ytti { background: linear-gradient(135deg, #47604f 0%, #1e3a55 70%); }
+  .t-wpdw { background: linear-gradient(135deg, #b07a5a 0%, #9a6b3f 55%, #47604f 100%); }
+  .live .body { padding: 0.8rem 0.85rem 0.9rem; }
+  .live .body a { font-weight: 650; text-decoration: none; border-bottom: 1px solid rgba(30,58,85,0.3); }
+  .live .body a:hover { border-bottom-color: var(--navy); }
+  .live .body p { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--soft); line-height: 1.45; }
+  .flag { display: inline-block; font-size: 0.62rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--brass); border: 1px solid rgba(154,107,63,0.4); border-radius: 999px; padding: 0.05rem 0.4rem; margin-left: 0.3rem; vertical-align: 1px; }
+
+  .work { margin: 3rem 0 0; border: 1px solid var(--line); border-radius: 0.9rem; background: linear-gradient(180deg, #ffffff 0%, #fdf9f1 100%); padding: 1.5rem 1.5rem 1.4rem; box-shadow: 0 2px 10px rgba(25,29,36,0.05); }
+  .work h2 { margin-top: 0; }
+  .work p { font-size: 0.98rem; }
+  .btn { display: inline-block; background: var(--navy); color: #fff; text-decoration: none; padding: 0.78rem 1.25rem; border-radius: 0.4rem; font-weight: 650; font-size: 0.96rem; }
+  .btn:hover { background: #162c42; }
+
+  .cases { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; margin: 1.5rem 0 0; }
+  .case { border: 1px solid var(--line); border-radius: 0.8rem; background: var(--card); padding: 1.2rem 1.25rem 1.1rem; display: flex; flex-direction: column; box-shadow: 0 1px 2px rgba(25,29,36,0.04); }
+  .case .tag { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); font-weight: 700; margin: 0 0 0.5rem; }
+  .case p { font-size: 0.93rem; margin: 0 0 0.6rem; }
+  .case .num { margin-top: auto; padding-top: 0.75rem; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--soft); }
+  .case .num b { color: var(--ink); font-size: 1.12rem; }
+
+  .how { margin: 1.4rem 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; }
+  .how li { border-left: 3px solid var(--sage); padding: 0.15rem 0 0.15rem 1rem; font-size: 0.94rem; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+  .stats li { border: 1px solid var(--line); border-radius: 0.6rem; padding: 0.7rem 0.8rem; font-size: 0.85rem; background: var(--card); color: var(--soft); }
+  .stats li b { display: block; font-family: Georgia, serif; font-size: 1.5rem; line-height: 1.1; color: var(--ink); letter-spacing: -0.01em; }
+
+  .mock { margin: 1.5rem 0 0; border: 1px solid var(--line); border-radius: 0.8rem; overflow: hidden; background: var(--card); }
+  .mock table { border-collapse: collapse; width: 100%; font-size: 0.87rem; }
+  .mock caption { text-align: left; font-size: 0.78rem; color: var(--soft); padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--line); }
+  .mock th, .mock td { text-align: left; padding: 0.5rem 0.85rem; border-bottom: 1px solid var(--line); }
+  .mock th { color: var(--soft); font-weight: 600; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  .mock tr:last-child td { border-bottom: 0; }
+
+
+  .note { margin: 3rem 0 0; border-top: 3px solid var(--brass); padding-top: 1.1rem; }
+  footer { margin-top: 3.6rem; border-top: 1px solid var(--line); padding-top: 1.1rem; font-size: 0.85rem; color: var(--soft); }
+  footer p { margin: 0 0 0.5rem; }
+
+  @media (max-width: 52rem) {
+    .live ol { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 40rem) {
+    .doors, .cases, .groups, .how { grid-template-columns: 1fr; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .live ol { grid-template-columns: 1fr; }
+    main { padding-top: 2.6rem; }
+  }
+  @media print {
+    body { background: #fff; font-size: 11.5pt; }
+    main { padding: 0; max-width: none; }
+    .case, .door, .group, .mock, .live li { break-inside: avoid; }
+  }
+  .portrait { position: relative; margin: 4px 0 26px; border-radius: 8px; overflow: hidden; border: 1px solid #e0d8ca; background: #ece5d9; }
+  .portrait .pic { display: block; width: 100%; height: 400px; background: url("paul-louis.jpg") center 20% / cover no-repeat; }
+  .portrait figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 26px 16px 12px; color: #fff; font-size: 13px; letter-spacing: 0.02em; background: linear-gradient(to top, rgba(25,29,36,0.80), rgba(25,29,36,0)); }
+  @media (max-width: 560px) { .portrait .pic { height: 320px; } }
+  .social-mirror { max-width: 716px; margin: 3.4rem 0 0; line-height: 1.62; }
+  .social-mirror h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); margin: 0 0 11px; }
+  .social-mirror p { font-size: 17px; line-height: 1.62; margin: 0 0 11px; }
+  .groups { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; margin: 16px 0 0; }
+  .group { border: 1px solid #e6ded1; border-radius: 7px; background: #ffffff; padding: 15px 16px; }
+  .group h3 { margin: 0 0 10px; font-family: inherit; font-size: 15px; font-weight: 600; letter-spacing: 0.02em; line-height: 1.3; }
+  .group .gsub { margin: 0 0 10px; color: #5f6672; font-size: 14px; line-height: 1.5; }
+  .group .item { margin: 0 0 12px; }
+  .group .item:last-child { margin-bottom: 0; }
+  .group .item a { color: var(--navy); font-size: 15px; font-weight: 650; line-height: 1.4; text-decoration: none; }
+  .group .item a:hover { text-decoration: underline; }
+  .group .item span { display: block; color: #5f6672; font-size: 14px; line-height: 1.5; }
+  @media (max-width: 560px) { .groups { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+
+  <p class="kicker">Paul Louis &middot; West Palm Beach, Florida</p>
+  <h1>I build the system, then I show you the numbers.</h1>
+
+  <p class="lede">I spent ten years selling into owner-run businesses. Then I got tired of doing the same work twice, so I taught myself to automate it, and now I build those systems for other people.</p>
+
+  <figure class="portrait">
+    <div class="pic" role="img" aria-label="Paul Louis, portrait"></div>
+    <figcaption>Paul Louis, West Palm Beach, Florida</figcaption>
+  </figure>
+
+  <p>Two things are on this page: the work I have done, and the work I can do for you. They are the same work at different sizes.</p>
+
+  <div class="doors">
+    <div class="door one">
+      <h3>You are hiring</h3>
+      <p>A sales, account, marketing or AI-support role. Start with the one-page proof: what I built, what it does, and the numbers I can defend.</p>
+      <a href="/proof">Read the one-page proof</a>
+    </div>
+    <div class="door two">
+      <h3>You run a small business</h3>
+      <p>You lose hours to quotes, follow-ups and a website nobody has touched since 2019. I fix that, starting with one job.</p>
+      <a href="#work">See how I work with a business</a>
+    </div>
+  </div>
+
+  <div class="live">
+    <h2>Live work, first</h2>
+    <p class="sub">Addresses that answer today, in the order I would show them. Every one is built by hand and still maintained by me.</p>
+    <ol>
+      <li>
+        <div class="thumb t-aeai"><i>in build</i><b>Atlantic Era AI</b></div>
+        <div class="body">
+          <b>Atlantic Era AI <span class="flag">in build</span></b>
+          <p>The name I work under: a live site kept current, search work, follow-up that goes out, and automation a small owner can afford. The site for the business itself is the next thing I put live.</p>
+        </div>
+      </li>
+      <li>
+        <div class="thumb t-port"><i>live</i><b>paul-louis-portfolio</b></div>
+        <div class="body">
+          <a href="https://paullouis1989.github.io/">paullouis1989.github.io</a>
+          <p>This page, designed, written, built and deployed by me, with a gate that refuses to publish a number I cannot trace.</p>
+        </div>
+      </li>
+      <li>
+        <div class="thumb t-ytti"><i>live</i><b>ytti.com</b></div>
+        <div class="body">
+          <a href="https://ytti.com/">ytti.com</a>
+          <p>The client site. I redesigned it in 2022 and have run it ever since: pages, search, campaigns and the domain.</p>
+        </div>
+      </li>
+      <li>
+        <div class="thumb t-wpdw"><i>live</i><b>westpalmdogwalker</b></div>
+        <div class="body">
+          <a href="https://westpalmdogwalker.com/">westpalmdogwalker.com</a>
+          <p>My own business: the site, the copy, the booking path and the routes behind it.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <h2>Why it fits the work you are hiring for</h2>
+  <p class="sub">The same three habits run through the systems below and the sales record under them.</p>
+  <ul class="how">
+    <li><b>I find the real problem before I build anything.</b> Every tool on this page exists because something failed first: a dropped message, a filter that filed nothing, a report that quietly reused yesterday's folder.</li>
+    <li><b>I write the rule down once, so it happens without me.</b> A decision I have to remember is a decision I will eventually skip. A decision in code runs while I am asleep.</li>
+    <li><b>If it cannot be checked, it is not done.</b> Every number here is recounted from the files that produced it, and a check that cannot fail is not a check.</li>
+  </ul>
+
+  <h2>Four things I built, in plain terms</h2>
+  <p class="sub">Each card is one job: what was wrong, what I made, and the number that came out of it.</p>
+
+  <div class="cases">
+    <div class="case">
+      <p class="tag">The big one</p>
+      <h3>A job search that runs itself</h3>
+      <p><b>Problem:</b> applications spread across six sites, follow-ups remembered in my head, the same letter retyped at midnight.</p>
+      <p><b>What I built:</b> one system that reads the job mail, checks whether the posting is still open, builds a tailored resume and letter, and writes the follow-up on the right day. Every morning it tells me what needs me.</p>
+      <p class="num"><b data-metric="applicationsTracked">239</b> applications tracked, <b data-metric="packsBuilt">475</b> application packs built. One gate refuses a duplicate send, so a mistake lands in a refusal instead of a recruiter's inbox.</p>
+    </div>
+
+    <div class="case">
+      <p class="tag">Client work</p>
+      <h3>A travel site that still earns its keep</h3>
+      <p><b>Problem:</b> a corporate travel agency whose site did not explain the one thing that separates it: a person who answers instantly, at any hour.</p>
+      <p><b>What I did:</b> redesigned the live site in 2022, wrote the copy, set up the search structure, and kept managing the domain and campaigns after the pages were finished.</p>
+      <p class="num"><b>2022 to now</b> one address, still live, still mine. When full-time work there ended I stayed on as a consultant instead of handing the site to someone else.</p>
+    </div>
+
+    <div class="case">
+      <p class="tag">My own business</p>
+      <h3>A dog-walking business with a waiting list</h3>
+      <p><b>Problem:</b> start a service business with no ad budget and no list of names.</p>
+      <p><b>What I do:</b> find clients one at a time, plan every visit the night before, and keep the promise that nobody is left waiting on a porch. The site, the copy and the booking path are mine.</p>
+      <p><b>The part that matters now:</b> two contracted walkers run the recurring Miami routes, and I am doing the same handover on my full route while a waiting list builds in Palm Beach. A service business that cannot be handed over is a job, not a business.</p>
+      <p class="num"><b data-metric="dogWalkingClients">50</b> recurring clients, booked this week, with two walkers carrying the Miami side.</p>
+    </div>
+
+    <div class="case">
+      <p class="tag">The loop</p>
+      <h3>Reports that get read instead of filed</h3>
+      <p><b>Problem:</b> research gets written and never opened, and requests made by text or mail vanish between three inboxes.</p>
+      <p><b>What I built:</b> a report is written, turned into a PDF, delivered, and stays marked unread until it is answered. One reply closes it or turns it into work. Every request is logged with a status.</p>
+      <p class="num"><b data-metric="researchReports">1143</b> reports, <b data-metric="pdfsWritten">455</b> of them delivered as PDFs, and an answer required for each one.</p>
+    </div>
+  </div>
+
+  <h2>The sales record underneath all of it</h2>
+  <p class="sub">Because a system is only worth what it sells.</p>
+
+  <div class="mock">
+    <table>
+      <caption>Where the numbers came from. Every row is a job, a client or a business, not an estimate.</caption>
+      <tr><th>Years</th><th>What I did</th><th>The number</th></tr>
+      <tr><td>2016 to now</td><td>Your Ticket Travel: account manager, then consultant</td><td>75+ corporate accounts, revenue up 41%, 25% of new business from referrals</td></tr>
+      <tr><td>2024 to 2026</td><td>Sales Representative, Meta Power Solutions</td><td>Two-year quota, finished <b data-metric="quotaOverPct">18</b>% over</td></tr>
+      <tr><td>2022 to 2024</td><td>Miami Territory Sales, Vienna Coffee</td><td>Existing book grown <b data-metric="territoryGrowthPct">220</b>% on a base I inherited, and the 305 Cafecito brand partnership around 305 Day</td></tr>
+      <tr><td>2022 to now</td><td>Owner, West Palm Dog Walker</td><td><b data-metric="dogWalkingClients">50</b> recurring clients, two contracted walkers</td></tr>
+      <tr><td>2011 to 2020</td><td>Owner and instructor, Learn Scuba With Paul</td><td><b data-metric="scubaYears">9</b> years self-employed</td></tr>
+    </table>
+  </div>
+
+  <p class="soft">Those are four different measures from four different jobs, and I do not add them together. The <b data-metric="territoryGrowthPct">220</b> percent is growth on a book I inherited, over two years. The <b data-metric="quotaOverPct">18</b> percent is a margin past a two-year quota, not a miracle. The <b data-metric="dogWalkingClients">50</b> clients are a business I still run. Saying which is which is the whole point of putting them down.</p>
+
+  <ul class="stats">
+    <li><b data-metric="tools">622</b> tools built</li>
+    <li><b data-metric="scheduledJobs">107</b> jobs on a schedule</li>
+    <li><b data-metric="automatedChecks">2721</b> automated checks</li>
+    <li><b data-metric="interviewBriefs">12</b> interview briefs written</li>
+  </ul>
+
+  <section class="more social-mirror">
+      <h2>Social and shop work</h2>
+      <p>Running a small business's accounts is a craft, not a chore. Eleven addresses where I did it myself: filmed,
+      written, edited, priced and published, on businesses that had to pay for themselves. Self-taught, and the
+      demonstration is the accounts rather than a certificate.</p>
+
+      <div class="groups">
+        <div class="group">
+          <h3>West Palm Dog Walker</h3>
+          <div class="item">
+            <a href="https://www.tiktok.com/@westpalmdogwalker">TikTok</a>
+            <span>Filmed on the route: short clips that show the service instead of describing it.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.instagram.com/dogwalkerservicemiami/">Instagram</a>
+            <span>The same walking business, which began in Miami before West Palm.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.facebook.com/miamidogwalkingservice/">Facebook</a>
+            <span>Kept as the record of how it was built; two contracted walkers run those routes.</span>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Miami Coffee Services</h3>
+          <p class="gsub">A sub-brand and concept designed and built for my role as Miami-Dade territory sales manager at Vienna Coffee.</p>
+          <div class="item">
+            <a href="https://www.instagram.com/coffeeservicemiami/">Instagram</a>
+            <span>The commercial coffee business: the offer, the photographs and the captions.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.facebook.com/miamicoffeeservices">Facebook</a>
+            <span>The same business in the same voice, on a second platform.</span>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Calm Waters, and the shop around it</h3>
+          <div class="item">
+            <a href="https://www.amazon.com/dp/B0HP7JHBKQ">The coloring book</a>
+            <span>Written and laid out page by page, published as a paperback on Amazon KDP.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.amazon.com/author/paul-louis">The author page</a>
+            <span>The page behind the book, claimed and kept by me.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.ebay.com/usr/learnscubawithpaul">The eBay resale store</a>
+            <span>Still open and still selling the t-shirts, hats and dive gear.</span>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Scuba with Paul</h3>
+          <div class="item">
+            <a href="https://www.youtube.com/@scubawithpaul">YouTube</a>
+            <span><b data-metric="youtubeVideos">58</b> videos filmed, edited and published solo, <b data-metric="youtubeViews">12977</b> views.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.instagram.com/scubawithpaul/">Instagram</a>
+            <span>The same footage cut for the feed, posted on a schedule I kept myself.</span>
+          </div>
+          <div class="item">
+            <a href="https://www.tripadvisor.com/Attraction_Review-g34227-d7001243-Reviews-Learn_Scuba_With_Paul-Fort_Lauderdale_Broward_County_Florida.html">Tripadvisor</a>
+            <span>Divers who found the school through the listing, with their reviews in their own words.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <p style="margin-top:1.2rem">All eleven addresses, with what each one is, are on <a href="/proof">the one-page proof</a>. What this proves is not reach: those audiences are divers, coffee buyers and dog owners, and I will not pretend they are the same buyer as a company hiring a marketing lead. What it proves is that I can carry a piece of work from an idea to something published, keep it current, and price it. That is the whole job of running a small business's accounts, and it is a service I now sell under Atlantic Era AI.</p>
+
+  <div class="note">
+    <h2>The honest part</h2>
+    <p class="soft">I am self-taught, and I say so plainly, because the work is the argument rather than the badge. No computer science degree, no model of my own, no certification on the wall. What I do is orchestration: read the real input, send it to the right tool, refuse rather than guess, and leave a record behind. The same is true of the marketing, which is fluent in the language and applied on my own businesses rather than borrowed from an agency. That is also what AI support work is, which is why I am good at it.</p>
+  </div>
+
+  <div class="work" id="work">
+    <h2>Work with me</h2>
+    <p><b>Atlantic Era AI</b> is the name I work under. One anchor client since 2022 paid the bills while I built the tooling, and I have deliberately kept it to one: a second client before the first was properly served would have been a promise I could not keep. That client is still mine today, and now the same work is going out to other small businesses.</p>
+    <p>What I do for a business of one to twenty-five people: the site, the search work, the social accounts that keep it visible, the follow-up that actually goes out, and the boring automations that stop the same task being done twice. The number I work against is what a new customer costs you to win, and what it costs to keep one. A free half hour first. Small jobs start at a flat quote, and you get the number after I have seen the problem rather than before.</p>
+    <p style="margin-bottom:0"><a class="btn" href="https://www.linkedin.com/in/scubawithpaul/">Book the free half hour</a></p>
+  </div>
+
+  <div class="note">
+    <h2>What is deliberately not here</h2>
+    <p class="soft">No client records, no addresses, no screenshots of real mail, no figures tied to a person. I have permission to name Your Ticket Travel and to describe the work and the history on these pages, and the other businesses shown here are my own, so every claim about them is mine to make. Where a number belongs to a client, it is the client's number, described without their data. The tracker image is a mocked layout with invented rows and always has been. Every number above is counted from the project's own files by counting rows and files, which is the point: the claim can be checked, so it does not need adjectives.</p>
+  </div>
+
+  <div class="note">
+    <h2>The personal one</h2>
+    <p class="soft"><b>Our Love Journey</b> is a book I wrote and built as a site: printed slips whose QR codes each open one chapter, pages that work on a phone, nothing behind a login. It is the most personal thing here, and it is the same habit as the rest: decide the shape once, then make every detail agree with it. <a href="https://our-love-journey.github.io/">our-love-journey.github.io</a></p>
+  </div>
+
+  <footer>
+    <p><a href="https://www.linkedin.com/in/scubawithpaul/">linkedin.com/in/scubawithpaul</a> &middot; <a href="https://westpalmdogwalker.com/">westpalmdogwalker.com</a> &middot; <a href="https://ytti.com/">ytti.com</a></p>
+    <p>Numbers recounted 27 November 2026 from the application tracker, the pack folders, the test suite, the report archive and the scheduled job templates. Counts only, no estimates. The channel figures were read from YouTube the same week and are treated as stale after thirty days, because a reach figure is only true as of the read.</p>
+  </footer>
+
+</main>
+</body>
+</html>
